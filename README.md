@@ -88,13 +88,20 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Regions Financial Agentic Access](https://apis.io/agentic-access/regions-financial/regions-financial-agentic-access/)
+- [Regions Financial Corporation Agentic Access](https://apis.io/agentic-access/regions-financial/regions-financial-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Account](https://apis.io/schemas/regions-financial/regions-account/)
+- [Account](https://apis.io/schemas/regions-financial/regions-financial-account/)
+- [Consent](https://apis.io/schemas/regions-financial/regions-financial-consent/)
+- [Customer](https://apis.io/schemas/regions-financial/regions-financial-customer/)
+- [PageInfo](https://apis.io/schemas/regions-financial/regions-financial-page-info/)
+- [Payment](https://apis.io/schemas/regions-financial/regions-financial-payment/)
+- [PaymentRequest](https://apis.io/schemas/regions-financial/regions-financial-payment-request/)
+- [Transaction](https://apis.io/schemas/regions-financial/regions-financial-transaction/)
 - [Transaction](https://apis.io/schemas/regions-financial/regions-transaction/)
 
 #### JSON Structure (2)
@@ -145,32 +152,32 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Regions Financial Authentication](https://apis.io/security/regions-financial/regions-financial-authentication/)
-- [Regions Financial Domain Security](https://apis.io/security/regions-financial/regions-financial-domain-security/)
+- [Regions Financial Corporation Authentication](https://apis.io/security/regions-financial/regions-financial-authentication/)
+- [Regions Financial Corporation Domain Security](https://apis.io/security/regions-financial/regions-financial-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Regions Financial Scopes](https://apis.io/scopes/regions-financial/regions-financial-scopes/)
+- [Regions Financial Corporation Scopes](https://apis.io/scopes/regions-financial/regions-financial-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Regions Financial Plans Pricing](https://apis.io/plans/regions-financial/regions-financial-plans-pricing/)
+- [Regions Financial Corporation Plans Pricing](https://apis.io/plans/regions-financial/regions-financial-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Regions Financial Rate Limits](https://apis.io/rate-limits/regions-financial/regions-financial-rate-limits/)
+- [Regions Financial Corporation Rate Limits](https://apis.io/rate-limits/regions-financial/regions-financial-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Regions Financial Finops](https://apis.io/finops/regions-financial/regions-financial-finops/)
+- [Regions Financial Corporation Finops](https://apis.io/finops/regions-financial/regions-financial-finops/)
 
 ## Where to find this API
 
@@ -180,18 +187,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.7 |
-| Contract quality | 52.6 |
+| Contract quality | 57.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 29.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,7 +208,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -214,8 +221,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.9** — Banking & Open Finance
+**Regulatory alignment 25.2** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/regions-financial/](https://apis.io/providers/regions-financial/).
 
