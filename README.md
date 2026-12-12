@@ -184,6 +184,9 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.regions.com)
+- [Support](https://www.regions.com/help)
+- [Terms of service](https://www.regions.com/personal-banking/overdraft-grace/terms-and-conditions)
+- [Privacy policy](https://www.regions.com/about-regions/privacy-security)
 
 ## API Evangelist rating
 
